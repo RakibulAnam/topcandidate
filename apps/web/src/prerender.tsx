@@ -29,7 +29,7 @@ export { SITE_URL };
 
 const DICTS = { en, bn };
 const LOCALES: Locale[] = ['en', 'bn'];
-const OG_IMAGE = `${SITE_URL}/og-toolkit.png`;
+const OG_IMAGE = `${SITE_URL}/og-toolkit-v2.png`; // rendered by scripts/build-og-image.mjs
 const ORG_ID = `${SITE_URL}/#organization`;
 const SITE_ID = `${SITE_URL}/#website`;
 

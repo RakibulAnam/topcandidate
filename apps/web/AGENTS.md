@@ -467,7 +467,8 @@ src/presentation/marketing/FeaturePage.tsx  Public feature pages (FEATURE screen
 src/presentation/i18n/localizedPaths.ts FEATURE_SLUGS + the URL↔language rules for public pages (English path, Bangla twin under /bn)
 src/presentation/components/ui/Wordmark.tsx  Public-page wordmark (logo mark + SVG "TOP CANDIDATE", role="img") — SVG so audits treat it as the logo it is
 public/robots.txt, public/llms.txt      Crawler rules (AI bots explicitly allowed) + plain-text product summary for LLMs. Keep llms.txt's prices/features/positioning in step with the landing copy
-public/og-toolkit.png, favicon-96x96.png, icon-192/512.png, site.webmanifest   1200×630 share card + Google-search favicon (96px, listed first) + PWA icons (cream tile = the app-icon exception, §10)
+public/og-toolkit-v2.png, favicon-96x96.png, icon-192/512.png, site.webmanifest   1200×630 share card + Google-search favicon (96px, listed first) + PWA icons (cream tile = the app-icon exception, §10)
+scripts/build-og-image.mjs              Renders the share card with headless Chrome. Its chips repeat the landing price line, so re-run it when pricing changes, write a NEW filename (share sites cache by URL) and update OG_IMAGE in src/prerender.tsx
 src/index.css                           Tailwind v4 entry (@import "tailwindcss") + @theme brand tokens + global/mobile rules
 metadata.json                           App name + description (used by platform)
 package.json                            Name: "top-candidate"
